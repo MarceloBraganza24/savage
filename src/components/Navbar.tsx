@@ -15,7 +15,7 @@ export default function Navbar() {
     <header className="fixed left-0 top-0 z-50 w-full border-b border-white/10 bg-black/50 backdrop-blur-xl">
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 md:px-10">
         <a href="#inicio" onClick={() => setOpen(false)} className="flex items-center gap-3">
-          <Image src="/images/logo.png" alt="Savage Centro de Entrenamiento" width={48} height={48} className="rounded-full" />
+          <Image src="/images/logo.webp" alt="Savage Centro de Entrenamiento" width={48} height={48} className="rounded-full" />
           <div className="leading-none">
             <p className="font-display text-3xl tracking-wide text-white">SAVAGE</p>
             <p className="text-[10px] uppercase tracking-[0.25em] text-white/50">
